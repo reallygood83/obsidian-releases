@@ -19024,5 +19024,12 @@
     "author": "Musashino Software",
     "description": "AI-powered speech-to-text transcription using OpenAI GPT-4o and Whisper APIs.",
     "repo": "mssoftjp/obsidian-ai-transcriber"
-  }
+  },
+  	{
+		id: google-workspace-sync,
+		name: Google Workspace Sync,
+		author: Kim Moon Jung,
+		description: Create Google Forms quizzes and surveys with AI, and embed Google Sheets in your notes.,
+		repo: reallygood83/workspace
+	}
 ]

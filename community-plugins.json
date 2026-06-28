@@ -18870,5 +18870,12 @@
     "author": "protoavatar",
     "description": "Sync newsletters and kindle highlights from your newslog.me daily bundles.",
     "repo": "protoavatar/obsidian-newsletters"
+  },
+  {
+    "id": "master-of-knowledge",
+    "name": "Master of Knowledge",
+    "author": "김문정",
+    "description": "Turn your vault into a Gemini File Search and Agent-powered knowledge workspace.",
+    "repo": "reallygood83/omg-search"
   }
 ]

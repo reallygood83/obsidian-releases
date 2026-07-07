@@ -38169,5 +38169,12 @@
     "author": "Serena",
     "description": "Shortens the backlink the Tasks plugin displays under each task to just the note basename, instead of the full path, heading, and .md extension. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "vishae/tasks-backlink-shortener"
+  },
+  {
+    "id": "reallygood-research",
+    "name": "ReallyGood Research",
+    "author": "reallygood83",
+    "description": "Run NotebookLM and Tavily deep research, then save cited Markdown notes and visual HTML reports in your Obsidian vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "reallygood83/reallygood-research"
   }
 ]

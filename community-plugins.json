@@ -41228,5 +41228,12 @@
     "author": "Chris Oguntolu",
     "description": "Manage Git repositories with an intuitive UI: interactive commit graph, source control panel, and diff viewer. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "chrisurf/obsidian-git-history"
+  },
+  {
+    "id": "note-sweep",
+    "name": "Note Sweep",
+    "author": "reallygood83",
+    "description": "Local vault radar + triage. Open notes, trash, open Obsigravity chat. KO/EN. No AI.",
+    "repo": "reallygood83/note-sweep"
   }
 ]
